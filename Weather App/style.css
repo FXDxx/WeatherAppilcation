@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  background: #061928;
+}
+
+.runtime-weather{
+    position: fixed;
+    top: 80px;
+    left: 200px;
+    border: 1px solid black;
+    color: white;
+    padding-top: 40px;
+    height: 500px;
+    width: 500px;
+}
+.head{
+    text-align: center;
+}
+.div-columns{
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto;
+    gap: 20px;
+}
+#feels-like{
+    border: 1px solid black;
+}
+#precipitation{
+    border: 1px solid black;
+}
+#visibility{
+    border: 1px solid black;
+}
+#pressure{
+    border: 1px solid black;
+}
+
+
+
+#canvas{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    position: relative;
+    color: white;
+    margin-left: 50px;
+    
+}
+
+#input-text{
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding-left: 10px;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.runtime-weather button{
+    position: relative;
+    top: 9px;
+    height: 28px;
+    width: 35px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.material-symbols-outlined {
+   margin-right: 5px;
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
